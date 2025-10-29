@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Tennis Coach Bruxelles</title>
+  <meta name="description" content="Cours de tennis à Bruxelles: particuliers, enfants, adultes, débutants à avancés. Réservez un essai gratuit.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="/script.js"></script>
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <div class="brand">Tennis Coach Bruxelles</div>
+      <a class="cta" href="#contact">Réserver</a>
+    </nav>
+    <div class="hero-content">
+      <h1>Progressez en tennis, quel que soit votre niveau</h1>
+      <p>Coaching privé et petits groupes à Bruxelles (Uccle, Ixelles, Woluwe). Matériel fourni. Essai gratuit.</p>
+      <a href="#contact" class="btn">Réserver un essai</a>
+    </div>
+  </header>
+
+  <section class="features" id="offres">
+    <h2>Offres</h2>
+    <div class="cards">
+      <article class="card">
+        <h3>Individuel</h3>
+        <p>1h avec coach diplômé. Analyse vidéo et plan d'entraînement.</p>
+        <div class="price">45€ / h</div>
+      </article>
+      <article class="card">
+        <h3>Duo</h3>
+        <p>1h à deux joueurs. Idéal pour progresser et s'amuser.</p>
+        <div class="price">60€ / h</div>
+      </article>
+      <article class="card">
+        <h3>Enfants</h3>
+        <p>Groupes 6-12 ans. Méthode ludique, coordination et jeux.</p>
+        <div class="price">15€ / séance</div>
+      </article>
+    </div>
+  </section>
+
+  <section class="about" id="coach">
+    <h2>Le coach</h2>
+    <p>10+ ans d'expérience, certifié AFT. Spécialiste technique et mental. Séances sur courts extérieurs et indoor.</p>
+  </section>
+
+  <section class="faq" id="faq">
+    <h2>FAQ</h2>
+    <details>
+      <summary>Où se déroulent les cours ?</summary>
+      <p>Uccle, Ixelles, Woluwe (selon disponibilité). Possibilité de venir sur votre club.</p>
+    </details>
+    <details>
+      <summary>Faut-il un niveau minimum ?</summary>
+      <p>Non, débutants à compétiteurs. Séance d'essai pour définir vos objectifs.</p>
+    </details>
+    <details>
+      <summary>Fournissez-vous le matériel ?</summary>
+      <p>Oui: balles, échelles de rythme, radars. Raquettes dispo sur demande.</p>
+    </details>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Réserver un essai gratuit</h2>
+    <form id="contact-form">
+      <div class="row">
+        <input name="name" placeholder="Nom" required>
+        <input type="email" name="email" placeholder="Email" required>
+      </div>
+      <div class="row">
+        <input name="phone" placeholder="Téléphone">
+        <select name="offer">
+          <option>Individuel</option>
+          <option>Duo</option>
+          <option>Enfants</option>
+        </select>
+      </div>
+      <textarea name="message" placeholder="Objectifs et disponibilités" rows="4"></textarea>
+      <button type="submit" class="btn">Envoyer</button>
+      <p id="form-status" class="muted"></p>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 Tennis Coach Bruxelles — Instagram @tenniscoach.bxl — TVA BE0123.456.789</p>
+  </footer>
+</body>
+</html>

@@ -1,2 +1,10 @@
-# tennis-courses-landing
-Site vitrine pour des cours de tennis (landing rapide, formulaire de contact, tarifs, planning)
+# Tennis Coach Bruxelles — Site vitrine
+
+- Landing rapide, responsive
+- Offres, FAQ, coach, formulaire de contact
+- Déploiement auto via GitHub Pages (Actions)
+
+## Publier
+- Settings → Pages → Source: GitHub Actions
+- Onglet Actions → pages → Run workflow
+- URL: https://gqcpn2kfr6-prog.github.io/tennis-courses-landing/
